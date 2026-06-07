@@ -1,0 +1,23 @@
+# Raw MovieLens files
+*.dat
+ml-1m/
+ml-1m.zip
+
+# Generated CSV files
+import/*.csv
+!import/.gitkeep
+
+# Neo4j local data
+neo4j_data/
+neo4j_logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
